@@ -34,8 +34,9 @@ A functional prototype was successfully built and achieved controlled **roll, pi
 
 ## Repo Contents
 
-- `DA_Report.pdf` — full design-and-fabrication report (objectives, outcomes, challenges, images)
-- `images/` — design and fabricated prototype photos
+- `ROBOTICS-DA_Report.pdf` — full design-and-fabrication report (objectives, outcomes, challenges, images)
+- `Stewart Platform` — design photos
+- `Stewart Platform.STEP` — CAD file of the Stewarrt Platform
 
 ## Team
 
